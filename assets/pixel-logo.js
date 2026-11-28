@@ -5,7 +5,7 @@
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
-  const hero = canvas.closest('.hero');
+  const hero = canvas.closest('.hero, .welcome-party');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const maskWidth=390;
   let points=[], width=0, height=0, frame=0, last=0, visible=true, ready=false, clock=0;
