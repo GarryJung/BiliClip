@@ -8,7 +8,7 @@
     installer.classList.toggle('has-selection',!!name);instructions.hidden=!name;note.hidden=!name;buttons.hidden=!name;version.hidden=!name;
     document.querySelectorAll('[data-install-browser]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.installBrowser===name));b.setAttribute('aria-expanded',String(b.dataset.installBrowser===name));});
     if(!name)return;
-    download.hidden=!offline;download.href='downloads/BiliClip-8.2.1-offline.crx';download.textContent='下载离线 CRX';
+    download.hidden=!offline;download.href='downloads/BiliClip-8.2.3-offline.crx';download.textContent='下载离线 CRX';
     store.hidden=false;store.href=stores[channel];store.textContent='前往 '+channel+' 商店';
     note.textContent=offline?(name==='Chrome'?'优先从 Chrome 商店安装；无法访问时，可下载离线 CRX。':name+' 可直接从 Chrome 商店安装；无法访问时，使用同一份离线 CRX。'):name+' 使用专用商店版本，本站不提供离线安装。';
     heading.textContent='从 '+channel+' 商店安装';
