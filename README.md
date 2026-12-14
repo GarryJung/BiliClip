@@ -11,7 +11,7 @@
     <a href="https://bv.lcat.cc/changelog.html">更新日志</a> ·
     <a href="https://github.com/GarryJung/BiliClip/issues">反馈问题</a>
   </p>
-  <p>桌面浏览器扩展 · B 站网页版 · 当前离线版本 <strong>8.2.1</strong></p>
+  <p>桌面浏览器扩展 · B 站网页版 · 当前离线版本 <strong>8.2.3</strong></p>
 </div>
 
 ---
@@ -30,6 +30,16 @@
 | **操作引导** | 从工具栏菜单随时重开引导，熟悉各个面板。 |
 
 喵贴辅助填写和操作，执行后请核对内容，最后由你手动投稿。
+
+## 8.2.3 更新说明
+
+- 投稿标题框外右上角新增「复制标题」，方便制作封面。
+- 视频库默认每次打开自动刷新，可选每天首次打开或仅手动，并显示最近更新时间。
+- 个性化卡片视频库默认展开、贴左边框，与原编辑窗口等高；原编辑窗口位置和尺寸保持不变。
+- 修复主页复制按钮遮挡登录提示及登录弹窗。
+- 分别维护四浏览器版本，360 CRX3 沿用原签名身份。
+
+[查看完整 8.2.3 更新说明](https://bv.lcat.cc/changelog.html#v8-2-3)。Chrome 离线包已更新，商店版本以各商店详情页为准。更新后请刷新 B 站页面。
 
 ## 看看实际效果
 
@@ -55,7 +65,7 @@
 | **360 浏览器** | 从 360 插件应用商店安装。 |
 | **Arc、Dia、Comet、QQ、夸克、2345、百分、UC、搜狗等 Chromium 衍生浏览器** | 可从 Chrome 商店安装；无法访问时，使用同一份 Chrome 离线 CRX。 |
 
-[前往官网安装](https://bv.lcat.cc/#install) · [下载离线 CRX 8.2.1](downloads/BiliClip-8.2.1-offline.crx) · [离线安装图解](https://bv.lcat.cc/tutorial.html#install)
+[前往官网安装](https://bv.lcat.cc/#install) · [下载离线 CRX 8.2.3](downloads/BiliClip-8.2.3-offline.crx) · [离线安装图解](https://bv.lcat.cc/tutorial.html#install)
 
 离线下载直接提供 `.crx` 文件。Firefox、Edge 和 360 不提供离线包；各商店版本以详情页为准。
 
